@@ -1,0 +1,15 @@
+/.venv
+.env
+_pycache_
+data/
+.mypy_cache/
+vectorstore/
+__pycache__/
+demo.mov
+report.md
+CLAUDE.md
+proposal.md
+proposal.pdf
+report.pdf
+report.md
+
